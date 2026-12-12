@@ -3,6 +3,7 @@ import { DM_Sans, Manrope } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import AnalyticsTracker from "@/components/AnalyticsTracker";
 import { ToastProvider } from "@/context/ToastContext";
 import { SettingsProvider } from "@/context/SettingsContext";
 import { getSiteSettings, getPublishedServices, getPublishedSolutions } from "@/lib/settings";
@@ -214,6 +215,7 @@ export default async function RootLayout({
             <Navbar settings={settings} />
             <main className="flex-1 relative z-10">{children}</main>
             <Footer settings={settings} />
+            <AnalyticsTracker />
           </ToastProvider>
         </SettingsProvider>
       </body>

@@ -9,6 +9,7 @@ use App\Http\Controllers\SolutionController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\SettingController;
 use App\Http\Controllers\LocaleController;
+use App\Http\Controllers\TrafficController;
 
 /*
 |--------------------------------------------------------------------------
@@ -80,6 +81,7 @@ Route::prefix('admin')->group(function () {
             Route::resource('users', UserController::class)->names('admin.users');
             Route::get('/settings', [SettingController::class, 'index'])->name('admin.settings.index');
             Route::post('/settings', [SettingController::class, 'update'])->name('admin.settings.update');
+            Route::get('/traffic', [TrafficController::class, 'index'])->name('admin.traffic');
         });
     });
 });

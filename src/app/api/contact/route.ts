@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendInquiryEmails } from "@/lib/resend";
+import { getDbPool } from "@/lib/db";
 
 export async function POST(req: NextRequest) {
   try {
@@ -20,6 +21,25 @@ export async function POST(req: NextRequest) {
         { error: "Please provide a valid email address." },
         { status: 400 }
       );
+    }
+
+    if ([name, email, company, service, budget].some((v) => v && String(v).length > 255) || String(message).length > 10000) {
+      return NextResponse.json(
+        { error: "One of the fields is too long. Please shorten it and try again." },
+        { status: 400 }
+      );
+    }
+
+    // Save the lead so it appears in the admin Inquiries panel (status defaults to "new").
+    // A DB failure must not lose the lead, so the email is still sent below.
+    try {
+      await getDbPool().execute(
+        `INSERT INTO inquiries (name, email, company, service, budget, message, status, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, 'new', UTC_TIMESTAMP(), UTC_TIMESTAMP())`,
+        [String(name), String(email), company ? String(company) : null, String(service), budget ? String(budget) : null, String(message)]
+      );
+    } catch (dbErr) {
+      console.error("API /contact: failed to save inquiry:", dbErr);
     }
 
     // Trigger Resend email service

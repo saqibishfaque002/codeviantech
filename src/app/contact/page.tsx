@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
+import { track } from "@/lib/track";
 import SectionHeader from "@/components/SectionHeader";
 import { useToast } from "@/context/ToastContext";
 import { useSettings } from "@/context/SettingsContext";
@@ -73,6 +74,7 @@ function ContactFormContent() {
       }
 
       setSubmitted(true);
+      track("form_submit", "contact_form");
       showToast(
         "success",
         "Inquiry Received Successfully!",
