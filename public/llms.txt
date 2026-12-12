@@ -1,0 +1,30 @@
+# CodvianTech
+
+> CodvianTech (also written "Codvian Tech") is a software development company (software house) based in Karachi, Sindh, Pakistan. It builds custom software, web and mobile applications, ERP/CRM systems, POS software, school ERP and clinic EHR systems for businesses in Pakistan and worldwide. Clients get 100% ownership of their source code.
+
+- Website: https://www.codviantech.com
+- Location: Karachi, Sindh, Pakistan (serves clients in Pakistan and worldwide, remote delivery)
+- Phone / WhatsApp: +92 301 0031002
+- Contact form: https://www.codviantech.com/contact
+- Languages: English, Urdu
+
+## Services
+
+- [Custom Software Engineering](https://www.codviantech.com/services): bespoke desktop and enterprise software built around a company's own workflows.
+- [Web & Mobile Applications](https://www.codviantech.com/services): responsive web portals and cross-platform mobile apps for iOS and Android.
+- [Business Management (ERP & CRM)](https://www.codviantech.com/services): connected systems for operations, inventory and finance.
+- [Product Engineering & MVP](https://www.codviantech.com/services): rapid prototyping and scalable MVP launches for startups.
+- [Cloud Infrastructure & DevOps](https://www.codviantech.com/services): cloud deployments, APIs and automated CI/CD.
+- [Ongoing Maintenance & Support](https://www.codviantech.com/services): monitoring, security audits and dedicated engineering support.
+
+## Industry solutions
+
+- [Point of Sale (POS) Suite](https://www.codviantech.com/solutions): fast checkout, barcode scanning, offline mode, multi-branch inventory for retail and restaurants.
+- [School & Campus ERP](https://www.codviantech.com/solutions): admissions, fee billing, attendance and parent portal.
+- [Enterprise ERP Platform](https://www.codviantech.com/solutions): procurement, accounting and supply chain in one system.
+- [Clinic & Healthcare EHR](https://www.codviantech.com/solutions): patient scheduling, digital medical records and telemedicine.
+
+## Company
+
+- [About us and our team](https://www.codviantech.com/about)
+- [How we work (4-stage process)](https://www.codviantech.com/process)

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import React from "react";
 import SectionHeader from "@/components/SectionHeader";
 import Link from "next/link";
@@ -15,10 +16,12 @@ import {
 import { getSiteSettings } from "@/lib/settings";
 import { DEFAULT_SETTINGS } from "@/types/settings";
 
-export const metadata = {
-  title: "How We Work — CodvianTech",
+export const metadata: Metadata = {
+  title: "How We Work — Our Development Process",
   description:
-    "A transparent, 4-stage engineering roadmap: from architectural discovery to wireframing, agile development, and production launch.",
+    "A transparent 4-stage software development process at CodvianTech: discovery, design, agile development and launch, with clear pricing and support after go-live.",
+  alternates: { canonical: "/process" },
+  openGraph: { title: "How We Work — Our Development Process | CodvianTech", description: "A transparent 4-stage software development process at CodvianTech: discovery, design, agile development and launch, with clear pricing and support after go-live.", url: "/process", images: ["/opengraph-image"] },
 };
 
 const PROCESS_STEPS = [

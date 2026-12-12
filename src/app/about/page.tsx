@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import React from "react";
 import SectionHeader from "@/components/SectionHeader";
 import Link from "next/link";
@@ -16,10 +17,12 @@ import {
 import { getSiteSettings } from "@/lib/settings";
 import { DEFAULT_SETTINGS } from "@/types/settings";
 
-export const metadata = {
-  title: "About Us — CodvianTech",
+export const metadata: Metadata = {
+  title: "About Us — Our Team & Story",
   description:
-    "Meet the engineering team behind CodvianTech. We build thoughtful, dependable enterprise software and digital products with 100% code ownership.",
+    "Meet the CodvianTech engineering team in Karachi, Pakistan. We build thoughtful, dependable business software and digital products with 100% code ownership for our clients.",
+  alternates: { canonical: "/about" },
+  openGraph: { title: "About Us — Our Team & Story | CodvianTech", description: "Meet the CodvianTech engineering team in Karachi, Pakistan. We build thoughtful, dependable business software and digital products with 100% code ownership for our clients.", url: "/about", images: ["/opengraph-image"] },
 };
 
 const VALUES = [

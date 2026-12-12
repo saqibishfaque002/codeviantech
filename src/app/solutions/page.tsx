@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import React from "react";
 import SectionHeader from "@/components/SectionHeader";
 import Link from "next/link";
@@ -15,10 +16,12 @@ import {
   Zap,
 } from "lucide-react";
 
-export const metadata = {
-  title: "Industry Solutions — CodvianTech",
+export const metadata: Metadata = {
+  title: "Industry Solutions — POS, School ERP, Enterprise ERP & Clinic EHR",
   description:
-    "Explore our production-ready enterprise software solutions for retail stores, schools, operations teams, and healthcare practices.",
+    "Ready-to-deploy software from CodvianTech: POS for retail and restaurants, School & Campus ERP, Enterprise ERP, and Clinic EHR, built and supported in Karachi, Pakistan.",
+  alternates: { canonical: "/solutions" },
+  openGraph: { title: "Industry Solutions — POS, School ERP, Enterprise ERP & Clinic EHR | CodvianTech", description: "Ready-to-deploy software from CodvianTech: POS for retail and restaurants, School & Campus ERP, Enterprise ERP, and Clinic EHR, built and supported in Karachi, Pakistan.", url: "/solutions", images: ["/opengraph-image"] },
 };
 
 const SOLUTIONS_DATA = [
